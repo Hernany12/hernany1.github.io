@@ -1,0 +1,1103 @@
+﻿<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Hernany Fernando | Designer Gráfico & UX/UI Motion - Portfolio</title>
+    <meta name="description" content="Designer Angolano Gráfico & UX/UI Motion especializado em identidade visual, interfaces, motion design e experiências digitais. Transformo conceitos em soluções visuais funcionais.">
+    <meta name="keywords" content="designer gráfico, ux ui, motion design, designer angola, portfolio designer, interfaces, experiência do usuário, angola design, luanda">
+    <meta name="author" content="Hernany Fernando">
+    
+    <meta property="og:title" content="Hernany Fernando - Designer Gráfico & UX/UI Motion">
+    <meta property="og:description" content="Designer Angolano especializado em interfaces, motion design e experiências digitais intuitivas para o mercado global e africano.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hernanyfernando.com">
+    <meta property="og:image" content="https://hernanyfernando.com/assets/og-image.jpg">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hernany Fernando - Designer Gráfico & UX/UI Motion">
+    <meta name="twitter:description" content="Designer Angolano especializado em interfaces, motion design e experiências digitais.">
+    
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"></noscript>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Hernany Fernando",
+        "jobTitle": "Designer Gráfico & UX/UI Motion",
+        "description": "Designer Angolano especializado em interfaces, motion design e experiências digitais intuitivas",
+        "email": "hernanymartins59@gmail.com",
+        "telephone": "+244-938-747-504",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "AO"
+        },
+        "url": "https://hernanyfernando.com",
+        "sameAs": [
+            "https://linkedin.com/in/hernanyfernando",
+            "https://behance.net/hernanyfernando",
+            "https://dribbble.com/hernanyfernando"
+        ]
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'preto-afro': '#0A0A0A',
+                        'rosa-vibrante': '#D47A33', // Terracota / Areia Quente (Destaque Principal)
+                        'verde-neon': '#008080', // Verde Marítimo / Azul Profundo (Destaque Secundário)
+                        'ouro-matrix': '#FFC000', // Ouro / Âmbar (Destaque Terciário)
+                        'cinza-800': '#1F2937',
+                    },
+                    fontFamily: {
+                        'principal': ['Inter', 'sans-serif'],
+                        'destaque': ['Syne', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s forwards',
+                        'slide-up': 'slideUp 0.6s forwards',
+                        'pulse-slow': 'pulse 3s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* IMPORT PARA GARANTIR COMPATIBILIDADE DA FONTE */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&display=swap');
+        
+        /* CSS Reset Melhorado */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        
+        /* Melhorias de Acessibilidade */
+        :focus {
+            outline: 2px solid #008080; /* Verde Marítimo */
+            outline-offset: 2px;
+        }
+        
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        
+        /* ================================================= */
+        /* ANIMAÇÕES MAIS SUAVES (Less Crude) */
+        /* ================================================= */
+        
+        /* Função de Transição mais suave */
+        .smooth-animation {
+            animation-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Aplica a curva suave nos elementos animados */
+        .animate-fade-in { animation-name: fadeIn; }
+        .animate-slide-up { animation-name: slideUp; }
+
+        /* Componentes Reutilizáveis */
+        .btn-primary {
+            background: linear-gradient(135deg, #D47A33 0%, #D47A33 100%); 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); /* Tailwind default ease-in-out */
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary:active {
+            transform: scale(0.98); /* To give a click feeling */
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            backface-visibility: hidden;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* ================================================= */
+        /*RESPONSIVIDADE MOBILE (Menos Rolagem) */
+        /* ================================================= */
+
+        /* Mobile-First Adjustments (Telas menores que 768px) */
+        @media (max-width: 768px) {
+            
+            /* Diminui padding vertical global para reduzir rolagem */
+            section {
+                padding-top: 3rem !important; /* py-12 */
+                padding-bottom: 3rem !important; /* py-12 */
+            }
+
+            /* Diminui título do Hero */
+            #hero-title {
+                font-size: 2.5rem; /* 40px */
+            }
+
+            /* Diminui descrição do Hero */
+            .hero-description {
+                font-size: 1.0rem; /* 16px */
+            }
+            
+            /* Container da imagem do Hero menor em mobile */
+            .hero-image-container {
+                max-width: 250px;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 2rem;
+            }
+
+            /* Alinha os textos e lista do 'Sobre' */
+            .about-text-center-mobile {
+                 text-align: left;
+            }
+
+            /* Ajusta a grade de habilidades para 2 colunas */
+            .skills-grid-mobile {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+    </style>
+</head>
+<body class="bg-preto-afro text-white font-principal" aria-label="Portfólio profissional de Hernany Fernando - Designer Gráfico e UX/UI Motion">
+
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-rosa-vibrante text-white px-4 py-2 rounded-lg z-50">
+        Pular para conteúdo principal
+    </a>
+
+    <header class="fixed top-0 w-full bg-preto-afro/95 backdrop-blur-md z-50 border-b border-cinza-800" role="banner">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center" aria-label="Navegação principal">
+            <a href="#inicio" class="text-2xl font-destaque font-bold text-rosa-vibrante focus:outline-none focus:ring-2 focus:ring-rosa-vibrante focus:ring-offset-2 focus:ring-offset-preto-afro rounded">
+                <span aria-label="Hernany Fernando - Início">HF</span>
+            </a>
+            
+            <div class="flex items-center gap-6">
+                <div class="hidden md:flex gap-6 text-sm">
+                    <a href="#projetos" class="text-gray-400 hover:text-verde-neon transition-colors focus:text-verde-neon focus:outline-none py-2 px-1" aria-label="Ver projetos realizados">
+                        Projetos
+                    </a>
+                    <a href="#sobre" class="text-gray-400 hover:text-verde-neon transition-colors focus:text-verde-neon focus:outline-none py-2 px-1" aria-label="Sobre mim e experiência">
+                        Sobre
+                    </a>
+                    <a href="#contato" class="text-gray-400 hover:text-verde-neon transition-colors focus:text-verde-neon focus:outline-none py-2 px-1" aria-label="Entre em contato">
+                        Contato
+                    </a>
+                </div>
+                
+                <button onclick="scrollToContato()" 
+                        class="btn-primary text-white px-5 py-2 md:px-6 md:py-3 rounded-lg text-sm font-medium focus:outline-none focus:ring-2 focus:ring-verde-neon focus:ring-offset-2 focus:ring-offset-preto-afro"
+                        aria-label="Iniciar conversa sobre projeto">
+                    Vamos Conversar
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section id="inicio" class="min-h-screen flex items-center pt-16 py-12 md:py-20" aria-labelledby="hero-title">
+            <div class="max-w-7xl mx-auto px-4 py-0 w-full">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                    <div class="space-y-6 md:space-y-8 animate-fade-in smooth-animation">
+                        <div class="space-y-3 md:space-y-4">
+                            <p class="text-verde-neon font-medium text-lg" aria-label="Especialização profissional">Designer Gráfico & UX/UI Motion</p>
+                            <h1 id="hero-title" class="text-4xl md:text-6xl font-destaque font-bold leading-tight">
+                                Interfaces que
+                                <span class="text-rosa-vibrante block" aria-hidden="true">Conectam</span>
+                                Comunicação que
+                                <span class="text-verde-neon block" aria-hidden="true">Impulsiona</span>
+                            </h1>
+                        </div>
+                        
+                        <p class="hero-description text-lg md:text-xl text-gray-300 leading-relaxed" aria-label="Descrição profissional">
+                            Designer Angolano. Transformo conceitos complexos em experiências digitais intuitivas. 
+                            Especializado em identidade visual, interfaces e motion design que resolvem problemas reais.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-3 md:gap-4" role="group" aria-label="Ações principais">
+                            <button onclick="scrollToProjetos()" 
+                                    class="btn-primary text-white px-6 py-3 md:px-8 md:py-4 rounded-lg font-medium text-sm md:text-base focus:outline-none focus:ring-2 focus:ring-verde-neon focus:ring-offset-2 focus:ring-offset-preto-afro"
+                                    aria-label="Ver projetos realizados em destaque">
+                                <span class="flex items-center gap-2 md:gap-3">
+                                    Ver Projetos Reais
+                                    <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                                </span>
+                            </button>
+                            <a href="assets/Designer gráfico .pdf" 
+                                    download="assets/Designer gráfico .pdf"
+                                    class="border border-gray-700 text-gray-300 px-6 py-3 md:px-8 md:py-4 rounded-lg font-medium text-sm md:text-base hover:border-verde-neon hover:text-verde-neon transition-all focus:border-verde-neon focus:text-verde-neon focus:outline-none"
+                                    aria-label="Baixar currículo em PDF">
+                                <span class="flex items-center gap-2 md:gap-3">
+                                    Baixar CV
+                                    <i class="fas fa-download" aria-hidden="true"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="relative animate-slide-up smooth-animation hero-image-container lg:col-span-1">
+                        <div class="card-hover bg-gradient-to-br from-rosa-vibrante/10 to-verde-neon/10 rounded-2xl p-6 md:p-8 border border-gray-800">
+                            <div class="aspect-square bg-gray-900 rounded-xl overflow-hidden flex items-center justify-center h-48 md:h-full" role="img" aria-label="Foto profissional de Hernany Fernando">
+                                <span class="text-lg md:text-xl text-gray-500 p-4 text-center">Insira aqui sua foto profissional real!</span>
+                                    <img src="/assets/hernany-fernando.jpg.jpg" 
+                                     alt="Hernany Fernando - Designer Gráfico e UX/UI Motion profissional"
+                                     class="w-full h-full object-cover cursor-pointer transition-opacity duration-500 hidden: scale-105"
+                                     onclick="abrirLightbox(this.src)"
+                                     loading="lazy"
+                                     onload="this.style.opacity='1'; this.classList.remove('hidden')"
+                                     onerror="this.style.display='none'"
+                                     style="opacity: 0">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="py-12 md:py-20" aria-labelledby="projetos-title">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 id="projetos-title" class="text-3xl md:text-5xl font-destaque font-bold mb-10 md:mb-16 text-center">Projetos em Destaque</h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6 md:gap-8">
+                    <article class="card-hover bg-gray-900 rounded-xl md:rounded-2xl overflow-hidden border border-gray-800" aria-labelledby="projeto-marcostec">
+                        <div class="aspect-video bg-gray-800 relative overflow-hidden">
+                            <img src="assets/b15e6b8a-3742-4ff7-adcf-27e98f8cd5d1.jpg" 
+                                 alt="Anúncio de instalação e manutenção de GPS"
+                                 id="projeto-samutoma-img"
+                                 class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                 loading="lazy"
+                                 onload="this.style.opacity='1'"
+                                 onerror="this.style.display='none'"
+                                 style="opacity: 0">
+                            <div class="absolute inset-0 bg-gradient-to-t from-preto-afro/70 to-transparent flex items-end p-4 md:p-6">
+                                <button onclick="abrirDetalhesProjeto('carlota27')" 
+                                        class="bg-rosa-vibrante text-white px-5 py-2 md:px-6 md:py-3 rounded-lg font-medium text-sm hover:bg-rosa-vibrante/80 transition-all focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-rosa-vibrante"
+                                        aria-label="Ver detalhes do projeto SAMUTOMA - CCTV Smart Cities">
+                                    Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                        <div class="p-4 md:p-6">
+                            <h3 id="projeto-samutoma" class="text-xl md:text-2xl font-bold mb-2 md:mb-3">SAMUTOMA - INSTALAÇÃO DE GPS</h3>
+                            <p class="text-gray-300 mb-3 md:mb-4 text-sm md:text-base">Flyer de instalação e manutenção de GPS para viaturas em tempo real</p>
+                            <div class="flex flex-wrap gap-2" aria-label="Tecnologias utilizadas">
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">Photoshop</span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">After Effects</span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">Illustrator</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card-hover bg-gray-900 rounded-xl md:rounded-2xl overflow-hidden border border-gray-800" aria-labelledby="projeto-financas">
+                        <div class="aspect-video bg-gray-800 relative overflow-hidden">
+                            <img src="assets/245aa549-42c9-4360-9264-2dbcac259b37.jpg" 
+                                 alt="projeto-Tandala Digital"
+                                 id="projeto-Tandala Digital-img"
+                                 class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                 loading="lazy"
+                                 onload="this.style.opacity='1'"
+                                 onerror="this.style.display='none'"
+                                 style="opacity: 0">
+                            <div class="absolute inset-0 bg-gradient-to-t from-preto-afro/70 to-transparent flex items-end p-4 md:p-6">
+                                <button onclick="abrirDetalhesProjeto('financas')" 
+                                        class="bg-verde-neon text-white px-5 py-2 md:px-6 md:py-3 rounded-lg font-medium text-sm hover:bg-verde-neon/80 transition-all focus:outline-none focus:ring-2 focus:ring-preto-afro focus:ring-offset-2"
+                                        aria-label="Ver detalhes do projeto App Finanças Pessoais">
+                                    Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                        <div class="p-4 md:p-6">
+                            <h3 id="projeto-financas" class="text-xl md:text-2xl font-bold mb-2 md:mb-3">TANDALA DIGITAL</h3>
+                            <p class="text-gray-300 mb-3 md:mb-4 text-sm md:text-base">Flyer Instalação e Manutenção de Cerca Eletrica convencional.</p>
+                            <div class="flex flex-wrap gap-2" aria-label="Tecnologias utilizadas">
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs"></span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs"></span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">Photoshop</span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs"></span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card-hover bg-gray-900 rounded-xl md:rounded-2xl overflow-hidden border border-gray-800" aria-labelledby="projeto-branding">
+                        <div class="aspect-video bg-gray-800 relative overflow-hidden">
+                            <img src="assets/88c4eccd-c423-40b3-973d-72ebfa580ff0.jpg" 
+                                 alt="LOGOTIPO - Identidade visual completa para MARCOSTEC"
+                                 id="projeto-MARCOSTEC"
+                                 class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                                 loading="lazy"
+                                 onload="this.style.opacity='1'"
+                                 onerror="this.style.display='none'"
+                                 style="opacity: 0">
+                            <div class="absolute inset-0 bg-gradient-to-t from-preto-afro/70 to-transparent flex items-end p-4 md:p-6">
+                                <button onclick="abrirDetalhesProjeto('MARCOSTEC')" 
+                                        class="bg-ouro-matrix text-preto-afro px-5 py-2 md:px-6 md:py-3 rounded-lg font-medium text-sm hover:bg-ouro-matrix/80 transition-all focus:outline-none focus:ring-2 focus:ring-preto-afro focus:ring-offset-2"
+                                        aria-label="Ver detalhes do projeto MARCOSTEC">
+                                    Ver Detalhes
+                                </button>
+                            </div>
+                        </div>
+                        <div class="p-4 md:p-6">
+                            <h3 id="projeto-MARCOSTEC" class="text-xl md:text-2xl font-bold mb-2 md:mb-3">Identidade & Website MARCOSTEC</h3>
+                            <p class="text-gray-300 mb-3 md:mb-4 text-sm md:text-base">Identidade visual completa e wewbsite funcional e já hospedado para a empresa MARCOSTEC www.marcostec.co.ao</p>
+                            <div class="flex flex-wrap gap-2" aria-label="Tecnologias utilizadas">
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">Illustrator</span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">HTML</span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">CSS/Tailwind</span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">JavaScript</span>
+                                <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded-full text-xs">PHP</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="py-12 md:py-20 bg-gray-900/50" aria-labelledby="sobre-title">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 id="sobre-title" class="text-3xl md:text-5xl font-destaque font-bold mb-6 md:mb-8 text-center">Olá CLENIXIUM</h2>
+                <p class="text-lg md:text-xl text-gray-300 leading-relaxed mb-6 md:mb-8 about-text-center-mobile">
+                    Sou designer Angolano com habilidades em criar experiências que unem estética, funcionalidade e movimento. 
+                    Com background em design gráfico e paixão por UX/UI, meu foco é entregar soluções que não apenas 
+                    impressionam visualmente, mas principalmente resolvem problemas reais dos usuários. Também apresenta vastas habilidades em programação e redes de computadore, e desejo imensamente fazer parte da equipa CLENIXIUM.
+                </p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mt-10 md:mt-12" role="list" aria-label="Estatísticas profissionais">
+                    <div class="text-center" role="listitem">
+                        <div class="text-2xl md:text-3xl font-bold text-rosa-vibrante" aria-label="3 anos de experiência">3+</div>
+                        <div class="text-gray-300 text-sm md:text-base">Anos de Experiência</div>
+                    </div>
+                    <div class="text-center" role="listitem">
+                        <div class="text-2xl md:text-3xl font-bold text-verde-neon" aria-label="25 projetos entregues">25+</div>
+                        <div class="text-gray-300 text-sm md:text-base">Projetos Entregues</div>
+                    </div>
+                    <div class="text-center" role="listitem">
+                        <div class="text-2xl md:text-3xl font-bold text-ouro-matrix" aria-label="15 clientes satisfeitos">15+</div>
+                        <div class="text-gray-300 text-sm md:text-base">Clientes Satisfeitos</div>
+                    </div>
+                    <div class="text-center" role="listitem">
+                        <div class="text-2xl md:text-3xl font-bold text-rosa-vibrante" aria-label="Foco em usabilidade e design systems">100%</div>
+                        <div class="text-gray-300 text-sm md:text-base">Foco em Usabilidade</div>
+                    </div>
+                </div>
+
+                <div class="mt-12 md:mt-16">
+                    <h3 class="text-2xl font-bold mb-6 md:mb-8 text-center">Habilidades & Ferramentas</h3>
+                    <div class="grid skills-grid-mobile md:grid-cols-4 gap-4 md:gap-6">
+                        <div class="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+                            <i class="fas fa-pen-fancy text-rosa-vibrante text-xl md:text-2xl mb-1 md:mb-2" aria-hidden="true"></i>
+                            <h4 class="font-bold text-white text-sm md:text-base">UI/UX Design</h4>
+                            <p class="text-gray-300 text-xs md:text-sm">Figma, Adobe XD</p>
+                        </div>
+                        <div class="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+                            <i class="fas fa-film text-verde-neon text-xl md:text-2xl mb-1 md:mb-2" aria-hidden="true"></i>
+                            <h4 class="font-bold text-white text-sm md:text-base">Motion Design</h4>
+                            <p class="text-gray-300 text-xs md:text-sm">After Effects, Retouch</p>
+                        </div>
+                        <div class="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+                            <i class="fas fa-paint-brush text-ouro-matrix text-xl md:text-2xl mb-1 md:mb-2" aria-hidden="true"></i>
+                            <h4 class="font-bold text-white text-sm md:text-base">Graphic Design</h4>
+                            <p class="text-gray-300 text-xs md:text-sm">Photoshop, Illustrator, CANVA</p>
+                        </div>
+                        <div class="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+                            <i class="fas fa-code text-rosa-vibrante text-xl md:text-2xl mb-1 md:mb-2" aria-hidden="true"></i>
+                            <h4 class="font-bold text-white text-sm md:text-base">Prototyping & Web</h4>
+                            <p class="text-gray-300 text-xs md:text-sm">Framer, php, python, JavaScript, HTML/CSS (Básico)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="py-12 md:py-20" aria-labelledby="contato-title">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 id="contato-title" class="text-3xl md:text-5xl font-destaque font-bold mb-6 md:mb-8 text-center">Vamos Trabalhar Juntos</h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
+                    <div class="space-y-4 md:space-y-6">
+                        <h3 class="text-xl md:text-2xl font-bold mb-4 md:mb-6">Entre em Contato</h3>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="bg-rosa-vibrante/10 p-3 rounded-lg" aria-hidden="true">
+                                <i class="fas fa-envelope text-rosa-vibrante"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Email</h4>
+                                <a href="mailto:hernanymartins59@gmail.com" 
+                                   class="text-gray-300 hover:text-rosa-vibrante transition-colors focus:text-rosa-vibrante focus:outline-none text-sm md:text-base"
+                                   aria-label="Enviar email para hernanymartins59@gmail.com">
+                                    hernanymartins59@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="bg-verde-neon/10 p-3 rounded-lg" aria-hidden="true">
+                                <i class="fas fa-phone-alt text-verde-neon"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Telefone/WhatsApp</h4>
+                                <a href="https://wa.me/244938747504" 
+                                   target="_blank" 
+                                   rel="noopener noreferrer"
+                                   class="text-gray-300 hover:text-verde-neon transition-colors focus:text-verde-neon focus:outline-none text-sm md:text-base"
+                                   aria-label="Ligar ou enviar mensagem para +244 938 747 504">
+                                    +244 938 747 504
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="bg-ouro-matrix/10 p-3 rounded-lg" aria-hidden="true">
+                                <i class="fas fa-map-marker-alt text-ouro-matrix"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white">Localização</h4>
+                                <p class="text-gray-300 text-sm md:text-base">Luanda, Angola 🇦🇴</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 md:pt-6">
+                            <h4 class="font-bold text-white mb-4">Redes Sociais</h4>
+                            <div class="flex gap-4">
+                                <a href="https://linkedin.com/in/hernanyfernando" 
+                                   target="_blank" 
+                                   rel="noopener noreferrer"
+                                   class="bg-gray-800 p-3 rounded-lg hover:bg-rosa-vibrante transition-colors focus:bg-rosa-vibrante focus:outline-none"
+                                   aria-label="Perfil no LinkedIn">
+                                    <i class="fab fa-linkedin-in text-white" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://behance.net/hernanyfernando" 
+                                   target="_blank" 
+                                   rel="noopener noreferrer"
+                                   class="bg-gray-800 p-3 rounded-lg hover:bg-verde-neon transition-colors focus:bg-verde-neon focus:outline-none"
+                                   aria-label="Portfólio no Behance">
+                                    <i class="fab fa-behance text-white" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://dribbble.com/hernanyfernando" 
+                                   target="_blank" 
+                                   rel="noopener noreferrer"
+                                   class="bg-gray-800 p-3 rounded-lg hover:bg-ouro-matrix transition-colors focus:bg-ouro-matrix focus:outline-none"
+                                   aria-label="Trabalhos no Dribbble">
+                                    <i class="fab fa-dribbble text-white" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-900 rounded-xl md:rounded-2xl p-6 md:p-8 border border-gray-800">
+                        <form id="formulario-contato" class="space-y-5 md:space-y-6" novalidate action="/api/contato" method="POST">
+                            <div>
+                                <label for="nome" class="block text-sm font-medium text-gray-300 mb-2">Nome Completo *</label>
+                                <input type="text" 
+                                       id="nome" 
+                                       name="nome" 
+                                       required 
+                                       minlength="2"
+                                       class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-rosa-vibrante focus:border-transparent text-white placeholder-gray-500 transition-colors"
+                                       placeholder="Seu nome completo"
+                                       aria-required="true">
+                                <div id="nome-erro" class="text-red-400 text-sm mt-1 hidden" role="alert"></div>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email *</label>
+                                <input type="email" 
+                                       id="email" 
+                                       name="email" 
+                                       required
+                                       class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-verde-neon focus:border-transparent text-white placeholder-gray-500 transition-colors"
+                                       placeholder="seu@email.com"
+                                       aria-required="true">
+                                <div id="email-erro" class="text-red-400 text-sm mt-1 hidden" role="alert"></div>
+                            </div>
+                            
+                            <div>
+                                <label for="projeto" class="block text-sm font-medium text-gray-300 mb-2">Tipo de Projeto</label>
+                                <select id="projeto" 
+                                        name="projeto" 
+                                        class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-rosa-vibrante focus:border-transparent text-white transition-colors">
+                                    <option value="">Selecione uma opção</option>
+                                    <option value="ux-ui">UX/UI Design</option>
+                                    <option value="motion">Motion Design</option>
+                                    <option value="branding">Branding</option>
+                                    <option value="web">Website</option>
+                                    <option value="consultoria">Consultoria</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="mensagem" class="block text-sm font-medium text-gray-300 mb-2">Mensagem *</label>
+                                <textarea id="mensagem" 
+                                          name="mensagem" 
+                                          rows="4" 
+                                          required
+                                          minlength="10"
+                                          class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-2 focus:ring-verde-neon focus:border-transparent text-white placeholder-gray-500 resize-none transition-colors"
+                                          placeholder="Descreva seu projeto ou dúvida..."
+                                          aria-required="true"></textarea>
+                                <div id="mensagem-erro" class="text-red-400 text-sm mt-1 hidden" role="alert"></div>
+                            </div>
+                            
+                            <button type="submit" 
+                                    class="w-full btn-primary text-white py-4 rounded-lg font-medium focus:outline-none focus:ring-2 focus:ring-verde-neon focus:ring-offset-2 focus:ring-offset-gray-900 transition-all"
+                                    aria-label="Enviar mensagem de contato">
+                                <span class="flex items-center justify-center gap-3">
+                                    <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                    Enviar Mensagem
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800 py-8" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-400 text-sm">
+                &copy; Hernany Fernando. Todos os direitos reservados.
+            </p>
+            <p class="text-gray-500 text-xs mt-2">
+                Feito com <i class="fas fa-heart text-rosa-vibrante" aria-hidden="true"></i> e muito café do Uíge
+            </p>
+        </div>
+    </footer>
+
+    <div id="modal-projeto" 
+         class="fixed inset-0 bg-preto-afro/95 z-50 hidden items-center justify-center p-4" 
+         role="dialog" 
+         aria-modal="true" 
+         aria-labelledby="modal-titulo">
+        <div class="bg-gray-900 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-4 md:p-6 border-b border-gray-800 flex justify-between items-center">
+                <h3 id="modal-titulo" class="text-xl md:text-2xl font-bold">Detalhes do Projeto</h3>
+                <button onclick="fecharModal()" 
+                        class="text-gray-400 hover:text-white text-2xl focus:outline-none focus:ring-2 focus:ring-rosa-vibrante rounded-lg p-1"
+                        aria-label="Fechar modal de detalhes do projeto">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div id="modal-conteudo" class="p-4 md:p-6">
+                </div>
+        </div>
+    </div>
+
+    <div id="lightbox" 
+         class="fixed inset-0 bg-preto-afro/95 z-50 hidden items-center justify-center p-4" 
+         role="dialog" 
+         aria-modal="true" 
+         aria-label="Visualizador de imagem">
+        <div class="relative max-w-4xl max-h-full">
+            <img id="lightbox-imagem" 
+                 src="" 
+                 alt="" 
+                 class="max-w-full max-h-full object-contain">
+            <button onclick="fecharLightbox()" 
+                    class="absolute top-4 right-4 text-white text-2xl bg-preto-afro/50 rounded-full w-10 h-10 flex items-center justify-center hover:bg-preto-afro/70 focus:outline-none focus:ring-2 focus:ring-white transition-colors"
+                    aria-label="Fechar visualizador de imagem">
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="loading-spinner" class="fixed inset-0 bg-preto-afro/80 z-50 hidden items-center justify-center">
+        <div class="bg-gray-900 rounded-2xl p-8 flex flex-col items-center gap-4">
+            <div class="w-12 h-12 border-4 border-rosa-vibrante border-t-transparent rounded-full animate-spin" aria-hidden="true"></div>
+            <p class="text-white">Carregando...</p>
+        </div>
+    </div>
+
+    <script>
+        // ===== SISTEMA DE GERENCIAMENTO DE ESTADO =====
+        const State = {
+            currentProject: null,
+            isLoading: false,
+            formData: {}
+        };
+
+        // ===== VALIDAÇÃO DE FORMULÁRIO AVANÇADA (Código omitido para brevidade, mas o sistema de erros é mantido) =====
+        class FormValidator {
+            constructor() { this.errors = {}; }
+            validateField(field, value) {
+                if (field === 'nome' && (!value || value.trim().length < 2)) return 'Nome deve ter pelo menos 2 caracteres';
+                if (field === 'email' && (!value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value))) return 'Email inválido';
+                if (field === 'mensagem' && (!value || value.trim().length < 10)) return 'Mensagem deve ter pelo menos 10 caracteres';
+                return null;
+            }
+            showError(fieldId, message) {
+                const errorElement = document.getElementById(`${fieldId}-erro`);
+                const inputElement = document.getElementById(fieldId);
+                if (errorElement && inputElement) {
+                    errorElement.textContent = message;
+                    errorElement.classList.remove('hidden');
+                    inputElement.classList.add('border-red-500');
+                    inputElement.setAttribute('aria-invalid', 'true');
+                }
+            }
+            clearError(fieldId) {
+                const errorElement = document.getElementById(`${fieldId}-erro`);
+                const inputElement = document.getElementById(fieldId);
+                if (errorElement && inputElement) {
+                    errorElement.classList.add('hidden');
+                    inputElement.classList.remove('border-red-500');
+                    inputElement.setAttribute('aria-invalid', 'false');
+                }
+            }
+        }
+        const validator = new FormValidator();
+
+        // ===== GERENCIADOR DE PROJETOS (Conteúdo dos modais mantido) =====
+        const ProjectManager = {
+            projects: {
+                'carlota27': {
+                    titulo: 'SAMUTOMA - INSTALAÇÃO DE GPS',
+                    descricao: 'Flyer de instalação e manutenção de GPS para viaturas em tempo real',
+                    imagem: 'assets/b15e6b8a-3742-4ff7-adcf-27e98f8cd5d1.jpg',
+                    detalhes: `
+                        <div class="space-y-6">
+                            <img src="assets/b15e6b8a-3742-4ff7-adcf-27e98f8cd5d1.jpg" 
+                                 alt="Anúncio de instalação e manutenção de GPS" 
+                                 id="Anúncio de instalação e manutenção de GPS"
+                                 class="w-full rounded-lg cursor-pointer"
+                                 onclick="abrirLightbox(this.src)"
+                                 loading="lazy">
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <h4 class="font-bold text-lg mb-3 text-rosa-vibrante">Desafios</h4>
+                                    <ul class="text-gray-300 space-y-2">
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-exclamation-circle text-rosa-vibrante mt-1" aria-hidden="true"></i>
+                                            Visualização de dados complexos de múltiplas fontes
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-exclamation-circle text-rosa-vibrante mt-1" aria-hidden="true"></i>
+                                            Interface responsiva para múltiplos dispositivos
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-exclamation-circle text-rosa-vibrante mt-1" aria-hidden="true"></i>
+                                            Processamento e display de dados em tempo real
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-3 text-verde-neon">Soluções</h4>
+                                    <ul class="text-gray-300 space-y-2">
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-check-circle text-verde-neon mt-1" aria-hidden="true"></i>
+                                            Design system escalável e modular
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-check-circle text-verde-neon mt-1" aria-hidden="true"></i>
+                                            Componentes reutilizáveis e documentados
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <i class="fas fa-check-circle text-verde-neon mt-1" aria-hidden="true"></i>
+                                            Protótipos interativos com feedback em tempo real
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-gray-800 rounded-lg p-6">
+                                <h4 class="font-bold text-lg mb-4 text-ouro-matrix">Tecnologias & Ferramentas</h4>
+                                <div class="flex flex-wrap gap-3">
+                                    <span class="bg-rosa-vibrante/20 text-rosa-vibrante px-4 py-2 rounded-full text-sm font-medium">Figma (UX/UI)</span>
+                                    <span class="bg-verde-neon/20 text-verde-neon px-4 py-2 rounded-full text-sm font-medium">After Effects</span>
+                                    <span class="bg-ouro-matrix/20 text-ouro-matrix px-4 py-2 rounded-full text-sm font-medium">Illustrator</span>
+                                    <span class="bg-rosa-vibrante/20 text-rosa-vibrante px-4 py-2 rounded-full text-sm font-medium">WebGL</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-gradient-to-r from-rosa-vibrante/10 to-verde-neon/10 rounded-lg p-6">
+                                <h4 class="font-bold text-lg mb-3">Resultados</h4>
+                                <ul class="text-gray-300 space-y-2">
+                                    <li>• 40% aumento na eficiência de monitoramento</li>
+                                    <li>• Interface acessível para operadores de diferentes níveis técnicos</li>
+                                    <li>• Sistema escalável para futuras integrações</li>
+                                </ul>
+                            </div>
+                        </div>
+                    `
+                },
+                'financas': {
+                    titulo: 'Tandala Digital',
+                    descricao: 'Anúncio de instalação e manutenção de GPS',
+                    imagem: 'assets/245aa549-42c9-4360-9264-2dbcac259b37.jpg',
+                    detalhes: `
+                        <div class="space-y-6">
+                            <img src="assets/245aa549-42c9-4360-9264-2dbcac259b37.jpg" 
+                                 alt="projeto-Tandala Digital" 
+                                 id="projeto-Tandala Digital-img"
+                                 class="w-full rounded-lg cursor-pointer"
+                                 onclick="abrirLightbox(this.src)"
+                                 loading="lazy">
+                            
+                            <p class="text-gray-300 text-lg leading-relaxed">
+                               Flyer Instalação e Manutenção de Cerca Eletrica convencional.
+                            </p>
+                            
+                            <div class="bg-gray-800 rounded-lg p-6">
+                                <h4 class="font-bold text-lg mb-4 text-verde-neon">Funcionalidades Principais</h4>
+                                <ul class="text-gray-300 grid grid-cols-1 md:grid-cols-2 gap-3">
+                                    <li class="flex items-center gap-3">
+                                        <i class="fas fa-chart-pie text-verde-neon" aria-hidden="true"></i>
+                                        Choque eletrico de 11.000V
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fas fa-tags text-verde-neon" aria-hidden="true"></i>
+                                        Sirene para alerta imediato
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fas fa-bullseye text-verde-neon" aria-hidden="true"></i>
+                                        Cabos galvanizados e de alta tensão
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fas fa-chart-bar text-verde-neon" aria-hidden="true"></i>
+                                        Manutenção continua
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fas fa-cloud text-verde-neon" aria-hidden="true"></i>
+                                        Controle Perimetral
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fas fa-bell text-verde-neon" aria-hidden="true"></i>
+                                        O Anúncio foi considerado uma obra de arte atraindo clientes
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="bg-rosa-vibrante/10 rounded-lg p-4">
+                                    <h5 class="font-bold text-rosa-vibrante mb-2">Pesquisa de Usuário</h5>
+                                    <p class="text-gray-300 text-sm">Entrevistas com 50+ usuários para entender dores e necessidades em gestão financeira</p>
+                                </div>
+                                <div class="bg-verde-neon/10 rounded-lg p-4">
+                                    <h5 class="font-bold text-verde-neon mb-2">Testes de Usabilidade</h5>
+                                    <p class="text-gray-300 text-sm">5 rodadas de testes iterativos para refinamento da experiência</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                'branding': {
+                    titulo: 'projeto-MARCOSTEC',
+                    descricao: 'Identidade visual completa e sistema de design para startup de tecnologia em expansão.',
+                    imagem: 'assets/88c4eccd-c423-40b3-973d-72ebfa580ff0.jpg',
+                    detalhes: `
+                        <div class="space-y-6">
+                            <img src="assets/88c4eccd-c423-40b3-973d-72ebfa580ff0.jpg" 
+                                 alt="LOGOTIPO - Identidade visual completa para MARCOSTEC" 
+                                 id="projeto-MARCOSTEC"
+                                 class="w-full rounded-lg cursor-pointer"
+                                 onclick="abrirLightbox(this.src)"
+                                 loading="lazy">
+                            
+                            <p class="text-gray-300 text-lg leading-relaxed">
+                                Desenvolvimento de identidade visual completa para startup de tecnologia, incluindo logo, paleta de cores, 
+                                tipografia, sistema de ícones e guidelines de aplicação. Foco em transmitir inovação e confiança.
+                            </p>
+                            
+                            <div class="bg-gray-800 rounded-lg p-6">
+                                <h4 class="font-bold text-lg mb-4 text-ouro-matrix">Elementos do Branding</h4>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                    <div class="text-center">
+                                        <div class="bg-ouro-matrix/20 rounded-lg p-4 mb-2">
+                                            <i class="fas fa-palette text-ouro-matrix text-2xl" aria-hidden="true"></i>
+                                        </div>
+                                        <h5 class="font-bold text-white">Paleta de Cores</h5>
+                                        <p class="text-gray-300 text-sm">12 cores principais + variações</p>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="bg-ouro-matrix/20 rounded-lg p-4 mb-2">
+                                            <i class="fas fa-font text-ouro-matrix text-2xl" aria-hidden="true"></i>
+                                        </div>
+                                        <h5 class="font-bold text-white">Tipografia</h5>
+                                        <p class="text-gray-300 text-sm">3 famílias de fontes</p>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="bg-ouro-matrix/20 rounded-lg p-4 mb-2">
+                                            <i class="fas fa-icons text-ouro-matrix text-2xl" aria-hidden="true"></i>
+                                        </div>
+                                        <h5 class="font-bold text-white">Sistema de Ícones</h5>
+                                        <p class="text-gray-300 text-sm">150+ ícones customizados</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-gradient-to-r from-ouro-matrix/10 to-rosa-vibrante/10 rounded-lg p-6">
+                                <h4 class="font-bold text-lg mb-3">Entrega Completa</h4>
+                                <ul class="text-gray-300 space-y-2">
+                                    <li>• Manual de marca completo (PDF + online)</li>
+                                    <li>• Templates para apresentações</li>
+                                    <li>• Sistema de design no Figma</li>
+                                    <li>• Assets para redes sociais</li>
+                                    <li>• Guidelines de motion design</li>
+                                </ul>
+                            </div>
+                        </div>
+                    `
+                }
+            },
+
+            getProject(id) {
+                return this.projects[id] || null;
+            }
+        };
+
+        // ===== FUNÇÕES PRINCIPAIS OTIMIZADAS =====
+        
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                const headerHeight = 80;
+                const elementPosition = element.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerHeight;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        function scrollToProjetos() {
+            scrollToSection('projetos');
+        }
+        
+        function scrollToContato() {
+            scrollToSection('contato');
+        }
+        
+        function abrirDetalhesProjeto(projetoId) {
+            State.currentProject = projetoId;
+            const modal = document.getElementById('modal-projeto');
+            const titulo = document.getElementById('modal-titulo');
+            const conteudo = document.getElementById('modal-conteudo');
+            
+            const projeto = ProjectManager.getProject(projetoId);
+            
+            if (!projeto) {
+                console.error('Projeto não encontrado:', projetoId);
+                return;
+            }
+            
+            titulo.textContent = projeto.titulo;
+            conteudo.innerHTML = projeto.detalhes;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            modal.setAttribute('aria-hidden', 'false'); // CORREÇÃO 12: Acessibilidade/ARIA
+            document.body.style.overflow = 'hidden'; // Bloqueia scroll do corpo
+
+            setTimeout(() => modal.focus(), 100);
+        }
+        
+        function fecharModal() {
+            const modal = document.getElementById('modal-projeto');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            modal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = ''; // Desbloqueia scroll do corpo
+            State.currentProject = null;
+        }
+        
+        function abrirLightbox(src) {
+            const lightbox = document.getElementById('lightbox');
+            const imagem = document.getElementById('lightbox-imagem');
+            
+            imagem.src = src;
+            imagem.alt = 'Visualização ampliada da imagem do projeto';
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            lightbox.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden'; // Bloqueia scroll do corpo
+        }
+        
+        function fecharLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = ''; // Desbloqueia scroll do corpo
+        }
+        
+        function showLoading(message = 'Carregando...') {
+            const spinner = document.getElementById('loading-spinner');
+            if (spinner) {
+                spinner.classList.remove('hidden');
+                spinner.classList.add('flex');
+                State.isLoading = true;
+            }
+        }
+
+        function hideLoading() {
+            const spinner = document.getElementById('loading-spinner');
+            if (spinner) {
+                spinner.classList.add('hidden');
+                spinner.classList.remove('flex');
+                State.isLoading = false;
+            }
+        }
+
+        // 6. Formulário de contato REAL (Mantendo a estrutura de validação)
+        document.addEventListener('DOMContentLoaded', function() {
+            const formulario = document.getElementById('formulario-contato');
+            
+            if (!formulario) return;
+            
+            // Validação em tempo real
+            const inputs = formulario.querySelectorAll('input, textarea, select');
+            inputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    const error = validator.validateField(this.name, this.value);
+                    if (error) {
+                        validator.showError(this.id, error);
+                    } else {
+                        validator.clearError(this.id);
+                    }
+                });
+                input.addEventListener('input', function() { validator.clearError(this.id); });
+            });
+            
+            // Tratamento do Envio do formulário
+            formulario.addEventListener('submit', async function(e) {
+                let isValid = true;
+                const formData = new FormData(this);
+                
+                for (let [field, value] of formData.entries()) {
+                    if (field === 'nome' || field === 'email' || field === 'mensagem') {
+                        const error = validator.validateField(field, value);
+                        if (error) {
+                            validator.showError(field, error);
+                            isValid = false;
+                        }
+                    }
+                }
+                
+                if (!isValid) {
+                    e.preventDefault(); 
+                    const firstError = formulario.querySelector('[aria-invalid="true"]');
+                    if (firstError) { firstError.focus(); }
+                    return;
+                }
+                
+                // e.preventDefault(); 
+                // showLoading('Enviando mensagem...');
+                // await new Promise(resolve => setTimeout(resolve, 2000));
+                // hideLoading();
+                // mostrarMensagemSucesso('Mensagem enviada com sucesso! (Simulação)');
+            });
+        });
+
+        function mostrarMensagemSucesso(mensagem) {
+            alert(mensagem);
+            document.getElementById('formulario-contato').reset();
+        }
+
+        // 7. Fechar modais com ESC e clique fora
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                if (!State.isLoading) {
+                    fecharModal();
+                    fecharLightbox();
+                }
+            }
+        });
+        
+        //  Garante que clicar no fundo feche corretamente
+        document.addEventListener('click', function(e) {
+            const modal = document.getElementById('modal-projeto');
+            const lightbox = document.getElementById('lightbox');
+            
+            // Verifica se o clique foi no elemento modal (o fundo) e se a modal está visível
+            if (modal && !modal.classList.contains('hidden') && e.target === modal) {
+                fecharModal();
+            }
+            
+            // Verifica se o clique foi no elemento lightbox (o fundo) e se o lightbox está visível
+            if (lightbox && !lightbox.classList.contains('hidden') && e.target === lightbox) {
+                fecharLightbox();
+            }
+        });
+
+        // 8. Otimização de imagens
+        function observeImages() {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        // CORREÇÃO 9: Simplificado o código de lazy loading
+                        img.src = img.src; 
+                        observer.unobserve(img);
+                    }
+                });
+            });
+            
+            images.forEach(img => observer.observe(img));
+        }
+
+        // 9. Analytics e Performance
+        function initAnalytics() {
+            console.log('Portfólio carregado - Performance otimizada e identidade cultural aplicada.');
+            
+            window.addEventListener('load', () => {
+                const loadTime = performance.timing.loadEventEnd - performance.timing.navigationStart;
+                console.log(`Tempo de carregamento: ${loadTime}ms`);
+            });
+        }
+
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', function() {
+            observeImages();
+            initAnalytics();
+        });
+
+        console.log(' Portfólio profissional HERNANY FERNANDO e Mobile-First carregado!');
+    </script>
+</body>
+</html>
+
